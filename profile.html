@@ -1,0 +1,203 @@
+<!--
+  Internet Programming – Assignment 1 (Mickey the Debug Dog)
+  Students: Hala Hassan (207609710))
+  GitHub: 
+  AI note: Layout/CSS structure drafted with GitHub Copilot (GPT-5.2) and regular chatgpt.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dog Debug the Mickey</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Rammetto+One&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="profile.css" />
+  </head>
+
+  <body>
+    <div class="page" id="page">
+      <header class="banner" id="banner">
+        <!-- NOTE: Banner structure should remain nested block elements -->
+        <div class="banner__inner" id="banner-inner">
+          <img
+            class="banner__profile-image"
+            src="profile.png"
+            alt="Mickey the Debug Dog profile photo"
+          />
+        </div>
+      </header>
+
+      <main class="content" id="content">
+        <h1 class="page-title" id="page-title">Dog Debug the Mickey</h1>
+
+        <!-- INFO + ENDORSEMENTS row -->
+        <div class="two-up" id="two-up">
+          <section class="panel" id="info" aria-labelledby="info-title">
+            <div class="panel__body panel__body--info">
+              <div class="panel__text">
+                <h2 class="panel__title" id="info-title">Info</h2>
+
+                <p>
+                  Many a programmer have heard of
+                  <a href="https://en.wikipedia.org/wiki/Rubber_duck_debugging">Rubber Duck
+                    Debugging</a>. But they do not know the invincible power of a Debug Dog.
+                </p>
+                <p>
+                  <a href="https://en.wikipedia.org/wiki/Dog">Dogs</a> are known in many
+                  cultures as men and women's best friends. Most cultures rate these mythical
+                  creatures as above average intelligence, making them especially good at
+                  helping to debug those tough problems in your code.
+                </p>
+
+                <div class="info-grid" id="info-grid">
+                  <section class="info-card" aria-label="Real Name">
+                    <h3 class="info-card__title">Real Name</h3>
+                    <p class="info-card__value">
+                      GOSIG GOLDEN by
+                      <a href="https://www.ikea.com/">Ikea</a>
+                    </p>
+                  </section>
+
+                  <section class="info-card" aria-label="Birthdate / Gotcha Day">
+                    <h3 class="info-card__title">Birthdate/"Gotcha Day"</h3>
+                    <p class="info-card__value">
+                      Born &copy; 2001 in China, but found at a rummage sale in Seattle, WA
+                      in March of 2012.
+                    </p>
+                  </section>
+
+                  <section class="info-card" aria-label="Powers">
+                    <h3 class="info-card__title">Powers</h3>
+                    <p class="info-card__value">
+                      As Douglas Adams once said "One is never alone with a rubber duck."
+                      Mickey, the Debug Dog is a patient listener, able to help you solve
+                      your debugging woes. Unlike a rubber duck, Mickey is also soft and
+                      cuddly, doubling as a pillow for those occasional times you need to
+                      just close your eyes for a 5 minute power nap.
+                    </p>
+                  </section>
+
+                  <section class="info-card" aria-label="Stats">
+                    <h3 class="info-card__title">Stats</h3>
+                    <p class="info-card__value">
+                      <strong>Real name:</strong> GOSIG GOLDEN<br />
+                      <strong>Preferred pronouns:</strong> They/Them<br />
+                      <strong>Size:</strong> 12&quot; x 16&quot; x 12&quot;<br />
+                      <strong>Weight:</strong> 2 lbs
+                    </p>
+                  </section>
+
+                  <section class="info-card" aria-label="Siblings">
+                    <h3 class="info-card__title">Siblings</h3>
+                    <p class="info-card__value">
+                      Francesca (Dark Purple)<br />
+                      Bartholomew (Light Green)<br />
+                      Marcello (Blue)<br />
+                      Cordelia (Dark Green)<br />
+                      Guinevier (Gold)
+                    </p>
+                  </section>
+                </div>
+              </div>
+
+              <div class="panel__media" aria-label="Info image">
+                <img class="media" src="info.jpg" alt="Mickey with a friend" />
+              </div>
+            </div>
+          </section>
+
+          <section
+            class="panel panel--endorsements"
+            id="endorsements"
+            aria-labelledby="endorsements-title"
+          >
+            <div class="panel__body panel__body--endorsements">
+              <div class="panel__media" aria-label="Endorsements image">
+                <img class="media" src="endorsement.jpg" alt="Mickey on clouds" />
+              </div>
+
+              <div class="panel__text">
+                <h2 class="panel__title" id="endorsements-title">ENDORSEMENTS</h2>
+
+                <article class="endorsement" aria-label="Endorsement 1">
+                  <p>
+                    I remember the first time I met Mickey the Debug Dog. Mickey looked so
+                    fierce as they stared at the code with me. I slowly explained everything
+                    and they listened to my every word. The pauses were uncomfortable, but
+                    then I SAW it. I saw the error. Mickey saved me hours of anguish.
+                  </p>
+                  <hr class="endorsement__rule" />
+                  <p class="endorsement__name">Sofia H, AP CS student.</p>
+                </article>
+
+                <article class="endorsement" aria-label="Endorsement 2">
+                  <p>
+                    Mickey KNOWS THE WAE Mickey
+                  </p>
+                  <hr class="endorsement__rule" />
+                  <p class="endorsement__name">Manesh J, Software Engineer, Imaginarium.</p>
+                </article>
+
+                <article class="endorsement" aria-label="Endorsement 3">
+                  <p>
+                    Mickey has been an amazing help to me, someone who listens to every
+                    problem and is never judgemental.
+                  </p>
+                  <hr class="endorsement__rule" />
+                  <p class="endorsement__name">Chris L, Programming Club Participant.</p>
+                </article>
+
+                <article class="endorsement" aria-label="Endorsement 4">
+                  <p>
+                    Add your own endorsement here!
+                  </p>
+                  <hr class="endorsement__rule" />
+                  <p class="endorsement__name">Hala H</p>
+                </article>
+
+                <article class="endorsement" aria-label="Endorsement 5">
+                  <p>
+                    Add your friend's endorsement here!
+                  </p>
+                  <hr class="endorsement__rule" />
+                  <p class="endorsement__name">Chen H</p>
+                </article>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- FRIENDS -->
+        <section class="panel panel--friends" id="friends" aria-labelledby="friends-title">
+          <div class="panel__body panel__body--friends">
+            <div class="panel__text">
+              <h2 class="panel__title" id="friends-title">MEET THE DEBUGGING SQUAD</h2>
+            </div>
+
+            <div class="friends" aria-label="Friends list">
+              <img class="friend" src="friend1.jpg" alt="Friend 1" />
+              <img class="friend" src="friend2.jpg" alt="Friend 2" />
+              <img class="friend" src="friend3.jpg" alt="Friend 3" />
+              <img class="friend" src="friend4.jpg" alt="Friend 4" />
+              <img class="friend" src="friend5.jpg" alt="Friend 5" />
+              <img class="friend" src="friend6.jpg" alt="Friend 6" />
+              <img class="friend" src="friend7.jpg" alt="Friend 7" />
+              <img class="friend" src="friend8.jpg" alt="Friend 8" />
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer" id="footer">
+        Zefat Academic College
+      </footer>
+    </div>
+  </body>
+</html>

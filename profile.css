@@ -1,0 +1,274 @@
+/*
+  Internet Programming – Assignment 1 (Mickey the Debug Dog)
+  AI note: Layout/CSS structure drafted with GitHub Copilot (GPT-5.2).
+*/
+
+:root {
+  --container-width: 80%;
+  --container-v-margin: 3%;
+
+  --shadow-color: rgba(0, 0, 0, 0.2);
+  --panel-padding-y: 2%;
+  --panel-padding-x: 5%;
+
+  --title-shadow: 3px 3px 1px #999999;
+  --section-title-size: 2.5vw;
+  --main-title-size: 3vw;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Bree Serif", serif;
+
+  /* Background image requirements */
+  background-image: url("background.webp");
+  background-attachment: fixed;
+  background-repeat: repeat;
+  background-size: cover;
+}
+
+.page {
+  width: var(--container-width);
+  margin: var(--container-v-margin) auto;
+  background: #ffffff;
+  box-shadow: 0 10px 10px 10px var(--shadow-color);
+}
+
+/* Header (Banner) */
+.banner {
+  height: 350px;
+  background-image: url("banner.png");
+  background-repeat: no-repeat;
+
+  /* image must cover 100% of container and be fully visible */
+  background-size: 100% 100%;
+  background-position: center;
+
+  position: relative;
+}
+
+.banner__inner {
+  margin-left: 2%;
+  height: 100%;
+  position: relative;
+}
+
+.banner__profile-image {
+  width: 200px;
+  height: 200px;
+  border: 10px solid #ffffff;
+  border-radius: 50%;
+
+  position: absolute;
+  top: 70%;
+  left: -2%;
+
+  object-fit: cover;
+  background: #ffffff;
+}
+
+/* Main title */
+.page-title {
+  margin: 0;
+  text-align: center;
+  padding-top: 10px;
+
+  font-family: "Rammetto One", cursive;
+  font-size: var(--main-title-size);
+  text-shadow: var(--title-shadow);
+}
+
+.content {
+  padding-bottom: 10px;
+}
+
+/* Shared panel block */
+.panel {
+  padding: var(--panel-padding-y) var(--panel-padding-x);
+}
+
+.panel__body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.panel__title {
+  margin: 0 0 10px;
+  font-size: var(--section-title-size);
+  text-transform: uppercase;
+}
+
+.panel__text p {
+  margin: 0 0 10px;
+}
+
+/* Wrapper for Info and Endorsements sections
+   Sections themselves are full-width; each section uses
+   its own internal two-column layout via .panel__body. */
+.two-up {
+  display: block;
+}
+
+/* Image block requirements (centered horizontally and vertically) */
+.panel__media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+}
+
+.media {
+  width: 30vw;
+  max-width: 400px;
+  max-height: 600px;
+  height: auto;
+  display: block;
+}
+
+/* Info: text then image (already ordered in HTML) */
+.panel__body--info {
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Info extra blocks about Didi */
+.info-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.info-card {
+  width: 40%;
+  min-width: 200px;
+}
+
+.info-card__title {
+  margin: 0;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.info-card__value {
+  margin: 4px 0 0;
+}
+
+/* Endorsements */
+.panel--endorsements {
+  background-image: url("clouds.webp");
+  background-repeat: repeat;
+}
+
+/* Endorsements: image first then text (already ordered in HTML) */
+.panel__body--endorsements {
+  grid-template-columns: 1fr 1fr;
+}
+
+.endorsement {
+  border-left: 10px solid #cccaca;
+  background: #ffffff;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.endorsement p {
+  margin: 0;
+}
+
+.endorsement__rule {
+  width: 40%;
+  margin: 10px 0;
+}
+
+.endorsement__name {
+  font-style: italic;
+}
+
+/* Friends */
+.panel--friends .panel__body {
+  grid-template-columns: 1fr;
+}
+
+.friends {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.friend {
+  height: 300px;
+  width: 200px;
+  padding: 10px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Footer */
+.footer {
+  background: #5f5b5b;
+  color: #000000;
+  font-weight: bold;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Mobile responsiveness (CSS only) */
+@media (max-width: 768px) {
+  :root {
+    --container-width: 95%;
+    --main-title-size: 9vw;
+    --section-title-size: 7vw;
+  }
+
+  .two-up {
+    grid-template-columns: 1fr;
+  }
+
+  /* Switch to flex on mobile so we can place images above text */
+  .panel__body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* images above text */
+  .panel__media {
+    order: -1;
+    min-height: auto;
+  }
+
+  .media {
+    width: 80vw;
+    max-width: 400px;
+  }
+
+  .friends {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .friend {
+    width: 200px;
+    height: 300px;
+  }
+
+  .info-card {
+    width: 100%;
+  }
+
+  .banner__profile-image {
+    left: 0;
+  }
+}
